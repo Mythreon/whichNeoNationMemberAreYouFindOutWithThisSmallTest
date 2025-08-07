@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Which Neo Nation Member Are You?</title>
+  <style>
+    body {
+      background-image: url('https://www.transparenttextures.com/patterns/brushed-alum.png');
+      background-color: #ff00ff;
+      font-family: "Papyrus", "Comic Sans MS", cursive, sans-serif;
+      color: #00ff00;
+      text-align: center;
+      margin: 0;
+    }
+    .question {
+      background-color: #ffff00;
+      border: 6px groove #0000ff;
+      margin: 30px;
+      padding: 20px;
+      box-shadow: inset 0 0 20px red;
+    }
+    button {
+      background-color: #00ffff;
+      color: black;
+      font-size: 18px;
+      font-weight: bold;
+      padding: 10px 20px;
+      border: 5px double red;
+      margin: 5px;
+      cursor: grab;
+    }
+    input {
+      font-size: 20px;
+      background-color: lime;
+      border: 3px dotted magenta;
+      color: blue;
+      padding: 8px;
+    }
+    .result {
+      font-size: 32px;
+      color: red;
+      background: #000000;
+      border: 7px ridge yellow;
+      margin: 40px;
+      padding: 30px;
+      display: none;
+      animation: blink 0.5s infinite alternate;
+    }
+    marquee {
+      font-size: 28px;
+      color: cyan;
+      background-color: black;
+      border: 5px solid red;
+    }
+    @keyframes blink {
+      0% { opacity: 1; }
+      100% { opacity: 0.3; }
+    }
+  </style>
+</head>
+<body>
+
+<marquee scrollamount="25" behavior="alternate">💥💀 WHICH NEO NATION MEMBER ARE YOU? 💀💥</marquee>
+
+<div id="quiz">
+  <div class="question" id="q1">
+    <p>Are you ready?</p>
+    <button onclick="next()"> Can't back down anyways</button>
+    <button onclick="next()"> Yes</button>
+  </div>
+
+  <div class="question" id="q2" style="display:none;">
+    <p>🌪️ Pick a vibe:</p>
+    <button onclick="next()">Mysterious & Loud</button>
+    <button onclick="next()">Cool but Weird</button>
+    <button onclick="next()">Gremlin Energy</button>
+    <button onclick="next()">Chill & Relaxed</button>
+    <button onclick="next()">Hyper & Energetic</button>
+    <button onclick="next()">Sassy & Fun</button>
+    <button onclick="next()">Feebu</button>
+  </div>
+
+  <div class="question" id="q3" style="display:none;">
+    <p>Do you use a lot of emojis</p>
+    <button onclick="next()">"Yea!"</button>
+    <button onclick="next()">"No💀☠️😳😳💀☠️☠️💜💜💜😘😘😍😍😍"</button>
+    <button onclick="next()">"BLARP!!"</button>
+  </div>
+
+    <div class="question" id="q4" style="display:none;">
+        <p>What is your favorite colour?</p>
+        <button onclick="next()">Pink</button>
+        <button onclick="next()">Blue</button>
+        <button onclick="next()">Green</button>
+        <button onclick="next()">Purple</button>
+        <button onclick="next()">Red</button>
+        <button onclick="next()">Black</button>
+    </div>
+
+    <div class="question" id="q5" style="display:none;">
+        <p>What is your favorite animal?</p>
+        <button onclick="next()">Cat</button>
+        <button onclick="next()">Dog</button>
+        <button onclick="next()">Bird</button>
+        <button onclick="next()">Fish</button>
+        <button onclick="next()">Reptile</button>
+        <button onclick="next()">Other</button>
+    </div>
+
+    <div class="question" id="q6" style="display:none;">
+        <p>Is Alina the cutest cat ever?</p>
+        <button onclick="next()">Yes, absolutely!</button>
+        <button onclick="next()">Yes.</button>
+        <button onclick="next()">Yes, she is.</button>
+        <button onclick="next()">Yes, she is the cutest.</button>
+        <button onclick="next()">Yes, she is the cutest cat ever.</button>
+        <button onclick="next()">Yes, she is the cutest cat ever, no doubt.</button>
+    </div>
+
+    <div class="question" id="q7" style="display:none;">
+        <p>What is your favorite food?</p>
+        <button onclick="next()">Pizza</button>
+        <button onclick="next()">Sushi</button>
+        <button onclick="next()">Burgers</button>
+        <button onclick="next()">Pasta</button>
+        <button onclick="next()">Salad</button>
+        <button onclick="next()">Dessert</button>
+        <button onclick="next()">Other</button>
+    </div>
+
+    <div class="question" id="q8" style="display:none;">
+        <p>Are you depressed?</p>
+        <button onclick="next()">Yes, very much so.</button>
+        <button onclick="next()">Yes, but I try to stay positive.</button>
+        <button onclick="next()">Sometimes, but I manage.</button>
+        <button onclick="next()">Not really, I try to stay happy.</button>
+        <button onclick="next()">No, I am generally happy.</button>
+        <button onclick="next()">No, I am always happy.</button>
+    </div>
+
+    <div class="question" id="q9" style="display:none;">
+        <p>What is your favorite hobby?</p>
+        <button onclick="next()">Gaming</button>
+        <button onclick="next()">Reading</button>
+        <button onclick="next()">Sports</button>
+        <button onclick="next()">Music</button>
+        <button onclick="next()">Art</button>
+        <button onclick="next()">Cooking</button>
+        <button onclick="next()">Other</button>
+    </div>
+
+    <div class="question" id="q10" style="display:none;">
+        <p>hOW OLD ARE YOU</p>
+        <button onclick="next()">Under 18</button>
+        <button onclick="next()">18-24</button>
+        <button onclick="next()">25-34</button>
+        <button onclick="next()">35-44</button>
+        <button onclick="next()">45-54</button>
+        <button onclick="next()">55-64</button>
+        <button onclick="next()">65+</button>
+    </div>
+
+    <div class="question" id="q11" style="display:none;">
+        <p>What is your favorite music genre?</p>
+        <button onclick="next()">Pop</button>
+        <button onclick="next()">Rock</button>
+        <button onclick="next()">Hip Hop</button>
+        <button onclick="next()">Classical</button>
+        <button onclick="next()">Jazz</button>
+        <button onclick="next()">Electronic</button>
+        <button onclick="next()">Other</button>
+    </div>
+
+    <div class="question" id="q12" style="display:none;">
+        <p>Are you a mod</p>
+        <button onclick="next()">No (boring)</button>
+        <button onclick="next()">Yes, I am a moderator.</button>
+        <button onclick="next()">Yes, I am a moderator of the Neo Nation.</button>
+        <button onclick="next()">Yes, I am a moderator of the Neo Nation Discord server
+        <button onclick="next()">Yes, I am a moderator of the Neo Nation Discord server.</button>
+        <button onclick="next()">Yes, I am a moderator of the Neo Nation Discord server. I am also a member of the Neo Nation.</button>
+        <button onclick="next()">Yes, I am a moderator of the Neo Nation Discord server. I am also a member of the Neo Nation. I am also a member of the Neo Nation.</button>
+    </div>
+    </div>
+
+    <div class="question" id="q13" style="display:none;">
+        <p>What is your favorite game?</p>
+        <button onclick="next()">Minecraft</button>
+        <button onclick="next()">Fortnite</button>
+        <button onclick="next()">Call of Duty</button>
+        <button onclick="next()">League of Legends</button>
+        <button onclick="next()">Valorant</button>
+        <button onclick="next()">Other</button>
+    </div>
+
+    <div class="question" id="q14" style="display:none;">
+        <p>Were you from the PW era?</p>
+        <button onclick="next()">Yes, I was a member of the PW era.</button>
+        <button onclick="next()">Yes, I was a member of the PW era.</button>
+        <button onclick="next()">Yes, I was a member of the PW era. I am still a member of the Neo Nation.</button>
+        <button onclick="next()">Yes, I was a member of the PW era. I am still a member of the Neo Nation. I am also a member of the Neo Nation Discord server.</button>
+        <button onclick="next()">Yes, I was a member of the PW era. I am still a member of the Neo Nation. I am also a member of the Neo Nation Discord server. I am also a moderator of the Neo Nation Discord server.</button>
+        <button onclick="next()">Yes, I was a member of the PW era. I am still a member of the Neo Nation. I am also a member of the Neo Nation Discord server. I am also a moderator of the Neo Nation Discord server. I am also a member of the Neo Nation.</button>
+        <button onclick="next()">Yes, I was a member of the PW era. I am still a member of the Neo Nation. I am also a member of the Neo Nation Discord server. I am also a moderator of the Neo Nation Discord server. I am also a member of the Neo Nation. I am also a member of the Neo Nation.</button>
+    </div>
+  <div class="question" id="q15" style="display:none;">
+    <p>💻 What is your username on Discord?</p>
+    <input type="text" id="username" placeholder="WE TRUST IN YOU">
+    <br><br>
+    <button onclick="reveal()">REVEAL DESTINY</button>
+  </div>
+</div>
+
+<div class="result" id="result"></div>
+
+<audio id="audio" src="https://www.soundjay.com/button/beep-07.wav" preload="auto"></audio>
+
+<script>
+  let current = 1;
+
+  function next() {
+    document.getElementById("audio").play();
+    document.getElementById("q" + current).style.display = "none";
+    current++;
+    if (current <= 15) {
+      document.getElementById("q" + current).style.display = "block";
+    }
+  }
+
+  function reveal() {
+    const name = document.getElementById("username").value.trim();
+    if (!name) {
+      alert("You must input your Neo handle!");
+      return;
+    }
+    const result = document.getElementById("result");
+    result.innerHTML = `👑 YOU ARE <span style="color: hotpink;">${name}</span> – THE ONE TRUE NEO NATION LEGEND. (Also I promise I will make an actual good one)`;
+    result.style.display = "block";
+    document.getElementById("quiz").style.display = "none";
+    document.getElementById("audio").play();
+  }
+</script>
+
+</body>
+</html>
